@@ -1,0 +1,7 @@
+{
+  "seed": 42,
+  "requested": 60,
+  "kept": 60,
+  "rejected": 0,
+  "reject_reasons": {}
+}

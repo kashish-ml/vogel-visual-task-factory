@@ -1,0 +1,14 @@
+{
+ "answer": "Apple",
+ "details": {
+  "bar_px": {
+   "Lemon": 152,
+   "Melon": 96,
+   "Cherry": 133,
+   "Grape": 87,
+   "Banana": 171,
+   "Apple": 366
+  }
+ },
+ "status": "agree"
+}

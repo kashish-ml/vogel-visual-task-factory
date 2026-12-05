@@ -1,0 +1,15 @@
+{
+ "answer": "yes",
+ "details": {
+  "bar_px": {
+   "Grape": 361,
+   "Guava": 338,
+   "Peach": 352,
+   "Cherry": 115,
+   "Mango": 315,
+   "Melon": 101,
+   "Papaya": 380
+  }
+ },
+ "status": "agree"
+}

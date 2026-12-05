@@ -1,0 +1,11 @@
+{
+ "answer": "Mango",
+ "details": {
+  "bar_px": {
+   "Banana": 315,
+   "Mango": 455,
+   "Guava": 87
+  }
+ },
+ "status": "agree"
+}

@@ -1,0 +1,15 @@
+{
+ "answer": "Grape",
+ "details": {
+  "bar_px": {
+   "Apple": 36,
+   "Guava": 301,
+   "Cherry": 54,
+   "Papaya": 59,
+   "Peach": 157,
+   "Lemon": 385,
+   "Grape": 459
+  }
+ },
+ "status": "agree"
+}

@@ -1,0 +1,15 @@
+{
+ "answer": "Mango",
+ "details": {
+  "bar_px": {
+   "Peach": 167,
+   "Grape": 103,
+   "Mango": 222,
+   "Cherry": 106,
+   "Papaya": 77,
+   "Banana": 122,
+   "Lemon": 38
+  }
+ },
+ "status": "agree"
+}

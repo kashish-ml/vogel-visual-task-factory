@@ -1,0 +1,11 @@
+{
+ "answer": "yes",
+ "details": {
+  "bar_px": {
+   "Grape": 148,
+   "Apple": 99,
+   "Melon": 225
+  }
+ },
+ "status": "agree"
+}

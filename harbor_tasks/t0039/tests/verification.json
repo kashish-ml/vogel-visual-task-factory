@@ -1,0 +1,24 @@
+{
+ "answer": "blue",
+ "details": {
+  "centroids_px": {
+   "orange": [
+    479.5,
+    209.0
+   ],
+   "purple": [
+    242.4,
+    166.1
+   ],
+   "blue": [
+    571.1,
+    83.0
+   ],
+   "brown": [
+    97.5,
+    67.5
+   ]
+  }
+ },
+ "status": "agree"
+}
